@@ -14,7 +14,7 @@
 // @connect      *
 // @run-at       document-idle
 // @noframes
-// @license      MIT
+// @license      LicenseRef-MITNC-1.1; https://github.com/DF-wu/taobaoOrderExporter/blob/main/LICENSE
 // ==/UserScript==
 
 (function () {

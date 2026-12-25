@@ -72,6 +72,10 @@ Tests require Node 24 and Python 3, with no npm dependencies. Synthetic fixtures
 
 Current API baseline: October 26, 2026. The script uses the page's own MTOP SDK and reports unexpected response formats rather than silently exporting missing logistics.
 
+## License
+
+The userscripts `taobaoOrderExporter.user.js` and `shengtian-predeclare.user.js` are licensed under [MITNC-1.1](LICENSE) (MIT + No Capture; source-available, not OSI open source). The license does not cover the Taobao page and API samples in `resource/`.
+
 ## Star History
 
 <a href="https://www.star-history.com/?repos=DF-wu/taobaoOrderExporter&amp;type=date">
