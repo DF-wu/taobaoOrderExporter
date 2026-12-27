@@ -72,6 +72,10 @@ python tests/test_shengtian_export.py
 
 新版 API 觀察基準：2026-10-26。實作直接使用淘寶頁面的 MTOP SDK；若官方變更資料結構，程式會顯示錯誤，請勿將缺漏的物流當成未發貨。
 
+## 授權
+
+`taobaoOrderExporter.user.js` 與 `shengtian-predeclare.user.js` 採 [MITNC-1.1](LICENSE)（MIT + No Capture，source-available，並非 OSI 開源授權）。授權範圍不包含 `resource/` 內的淘寶頁面與 API 範例。
+
 ## Star 趨勢
 
 <a href="https://www.star-history.com/?repos=DF-wu/taobaoOrderExporter&amp;type=date">
